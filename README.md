@@ -111,6 +111,7 @@ Build • Learn • Secure • Repeat
 
 </div>
 
+<div align="center">
 
 > A full-stack **OSINT-powered cybersecurity platform** combining React, FastAPI, Firebase, and AI.
 
@@ -121,6 +122,7 @@ Build • Learn • Secure • Repeat
 | Behavioural risk scoring | Custom AI pipeline |
 | Credential & identity threat profiling | OCR + FastAPI |
 
+</div>
 ---
 
 <div align="center">
@@ -133,12 +135,15 @@ Build • Learn • Secure • Repeat
 
 > A real-time **AI-assisted weather platform** with chatbot support and dynamic weather-reactive UI.
 
+<div align="center">
+
 | Feature | Tech Used |
 |:---|:---|
 | Real-time weather data | OpenWeather API + Node.js |
 | AI chatbot support | AI-assisted forecast workflows |
 | Dynamic weather-reactive UI | React + Tailwind CSS |
 
+</div>
 ---
 
 <div align="center">
@@ -152,11 +157,15 @@ Build • Learn • Secure • Repeat
 
 > A fully responsive **anime discovery platform** with categorized browsing and a sleek UI.
 
+<div align="center">
+  
 | Feature | Tech Used |
 |:---|:---|
 | Anime search & browse | Jikan API (MyAnimeList) |
 | Category & sidebar navigation | React + Styled Components |
 | Dynamic interactions | JavaScript |
+
+</div>
 
 ---
 
@@ -195,15 +204,20 @@ Build • Learn • Secure • Repeat
 
 **Thozhan Technician Services** &nbsp;|&nbsp; ![badge](https://img.shields.io/badge/Web%20Developer-brightgreen?style=flat-square) &nbsp;`July 2025 – Present`
 
+<div align="center">
+  
 | # | Responsibility |
 |:---:|:---|
 | 1 | Built customer-facing responsive web interfaces |
 | 2 | Enhanced UI functionality and cross-device user experience |
 
+<div />
 <br/>
 
 **Madras MindWorks Pvt Ltd** &nbsp;|&nbsp; ![badge](https://img.shields.io/badge/Web%20Dev%20Intern-blue?style=flat-square) &nbsp;`Dec 2025 – Feb 2026`
 
+<div align="center">
+  
 | # | Responsibility |
 |:---:|:---|
 | 1 | Worked on real-time client applications in a professional dev environment |
@@ -211,6 +225,7 @@ Build • Learn • Secure • Repeat
 | 3 | Improved UI responsiveness, performance, and frontend workflows |
 | 4 | Explored XR integration and browser-based 3D web experiences |
 
+</div>
 ---
 
 ## <img src="https://cdn.simpleicons.org/github/58A6FF" height="22"/> GitHub Statistics
