@@ -111,10 +111,11 @@ Build • Learn • Secure • Repeat
 
 </div>
 
-<div align="center">
+
 
 > A full-stack **OSINT-powered cybersecurity platform** combining React, FastAPI, Firebase, and AI.
 
+<div align="center">
 | Feature | Tech Used |
 |:---|:---|
 | Phishing & deepfake analysis | OpenCV + MediaPipe |
@@ -123,7 +124,8 @@ Build • Learn • Secure • Repeat
 | Credential & identity threat profiling | OCR + FastAPI |
 
 </div>
----
+
+<br />
 
 <div align="center">
 
@@ -167,7 +169,7 @@ Build • Learn • Secure • Repeat
 
 </div>
 
----
+<br />
 
 ## <img src="https://cdn.simpleicons.org/workplace/58A6FF" height="22"/> Experience
 
@@ -226,7 +228,8 @@ Build • Learn • Secure • Repeat
 | 4 | Explored XR integration and browser-based 3D web experiences |
 
 </div>
----
+
+<br />
 
 ## <img src="https://cdn.simpleicons.org/github/58A6FF" height="22"/> GitHub Statistics
 
@@ -250,7 +253,7 @@ Build • Learn • Secure • Repeat
 
 [![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JohnChristopher777&theme=tokyo-night&hide_border=true&area=true)](https://github.com/JohnChristopher777)
 
----
+<br />
 
 ## <img src="https://cdn.simpleicons.org/duolingo/58A6FF" height="22"/> Languages
 
@@ -267,7 +270,7 @@ Build • Learn • Secure • Repeat
 
 </div>
 
----
+<br />
 
 ## <img src="https://cdn.simpleicons.org/gitconnected/58A6FF" height="22"/> Connect With Me
 
@@ -280,10 +283,8 @@ Build • Learn • Secure • Repeat
 
 </div>
 
----
 
 <div align="center">
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
