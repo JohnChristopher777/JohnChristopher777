@@ -17,7 +17,7 @@
 
 </div>
 
----
+<br />
 
 ## <img src="https://cdn.simpleicons.org/devdotto/58A6FF" width="22"/> About Me
 
@@ -228,7 +228,6 @@ Build • Learn • Secure • Repeat
 | 4 | Explored XR integration and browser-based 3D web experiences |
 
 </div>
-
 <br />
 
 ## <img src="https://cdn.simpleicons.org/github/58A6FF" height="22"/> GitHub Statistics
@@ -287,7 +286,7 @@ Build • Learn • Secure • Repeat
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
+<br />
 
 "It is a long-stretch and tough journey, but definitely one worth remembering." 
 — John Christopher C
