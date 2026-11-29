@@ -3,9 +3,6 @@
 <!-- Animated Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=John%20Christopher%20C&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Systems%20Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
 
-<!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI-Powered+Application+Developer;Cybersecurity+Systems+Developer;React+%7C+Node.js+%7C+Python+%7C+FastAPI;Always+learning%2C+always+building)](https://git.io/typing-svg)
-
 <br/>
 
 <!-- Profile View Counter + Social Badges -->
@@ -267,12 +264,6 @@ Build • Learn • Secure • Repeat
 
 ---
 
-<div align="center">
-
-<!-- Phoenix / Platane animation -->
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Phoenix Animation" width="100%" />
-
-<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
