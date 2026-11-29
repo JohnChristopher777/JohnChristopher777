@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=John%20Christopher%20C&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Systems%20Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=John%20Christopher%20C&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Systems%20Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=62&descSize=16](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=John%20Christopher%20C&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Systems%20Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=62&descSize=16)" width="100%"/>
 
 <!-- Typing Animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI-Powered+Application+Developer;Cybersecure+Systems+Developer;React+%7C+Node.js+%7C+Java+%7C+Python;Always+learning%2C+always+building)](https://git.io/typing-svg)
@@ -19,8 +19,7 @@
 
 <br />
 
-## <img src="https://cdn.simpleicons.org/devdotto/58A6FF" width="22"/> About Me
-
+## <img src="[https://cdn.simpleicons.org/devdotto/58A6FF](https://cdn.simpleicons.org/devdotto/58A6FF)" width="22"/> About Me
 
 ```console
 john@github:~$ whoami
@@ -52,15 +51,13 @@ Build • Learn • Secure • Repeat
 - ![projects](https://img.shields.io/badge/-Built-orange?style=flat-square) Platforms from **cyber risk analyzers** to **anime databases**
 - ![mail](https://img.shields.io/badge/-Contact-D14836?style=flat-square&logo=gmail&logoColor=white) **johnchristopherc85@gmail.com**
 
-<br clear="right"/>
-
 ---
 
-## <img src="https://cdn.simpleicons.org/react/58A6FF" width="22"/> Tech Stack
+## <img src="[https://cdn.simpleicons.org/react/58A6FF](https://cdn.simpleicons.org/react/58A6FF)" width="22"/> Tech Stack
 
 <div align="center">
 
-**<img src="https://img.shields.io/badge/--E34F26?style=flat-square&logo=html5&logoColor=white" height="20"/> Frontend**
+**<img src="[https://img.shields.io/badge/--E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/--E34F26?style=flat-square&logo=html5&logoColor=white)" height="20"/> Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -69,7 +66,7 @@ Build • Learn • Secure • Repeat
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**<img src="https://img.shields.io/badge/--339933?style=flat-square&logo=nodedotjs&logoColor=white" height="20"/> Backend & APIs**
+**<img src="[https://img.shields.io/badge/--339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/--339933?style=flat-square&logo=nodedotjs&logoColor=white)" height="20"/> Backend & APIs**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -100,22 +97,21 @@ Build • Learn • Secure • Repeat
 
 ---
 
-## <img src="https://cdn.simpleicons.org/rocket/58A6FF" height="22"/> Featured Projects
+## <img src="[https://cdn.simpleicons.org/rocket/58A6FF](https://cdn.simpleicons.org/rocket/58A6FF)" height="22"/> Featured Projects
 
 <div align="center">
 
-**<img src="https://img.shields.io/badge/-AI--Powered%20Cyber%20Risk%20Exposure%20Analysis%20Tool-1a1a2e?style=flat-square&logo=shield&logoColor=red" height="22"/>**
+**<img src="[https://img.shields.io/badge/-AI--Powered%20Cyber%20Risk%20Exposure%20Analysis%20Tool-1a1a2e?style=flat-square&logo=shield&logoColor=red](https://img.shields.io/badge/-AI--Powered%20Cyber%20Risk%20Exposure%20Analysis%20Tool-1a1a2e?style=flat-square&logo=shield&logoColor=red)" height="22"/>**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-socialcheck1.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://socialcheck1.netlify.app/)
 [![Repo](https://img.shields.io/badge/Source-social__check-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JohnChristopher777/social_check)
 
 </div>
 
-
-
 > A full-stack **OSINT-powered cybersecurity platform** combining React, FastAPI, Firebase, and AI.
 
 <div align="center">
+
 | Feature | Tech Used |
 |:---|:---|
 | Phishing & deepfake analysis | OpenCV + MediaPipe |
@@ -129,7 +125,7 @@ Build • Learn • Secure • Repeat
 
 <div align="center">
 
-**<img src="https://img.shields.io/badge/-AI--Based%20Weather%20Prediction%20Website-1a1a2e?style=flat-square&logo=cloudfoundry&logoColor=blue" height="22"/>**
+**<img src="[https://img.shields.io/badge/-AI--Based%20Weather%20Prediction%20Website-1a1a2e?style=flat-square&logo=cloudfoundry&logoColor=blue](https://img.shields.io/badge/-AI--Based%20Weather%20Prediction%20Website-1a1a2e?style=flat-square&logo=cloudfoundry&logoColor=blue)" height="22"/>**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-waetherai.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://waetherai.netlify.app/)
 
@@ -146,11 +142,12 @@ Build • Learn • Secure • Repeat
 | Dynamic weather-reactive UI | React + Tailwind CSS |
 
 </div>
----
+
+<br />
 
 <div align="center">
 
-**<img src="https://img.shields.io/badge/-Anime%20Orbit%20%E2%80%94%20Anime%20Discovery%20Platform-1a1a2e?style=flat-square&logo=crunchyroll&logoColor=orange" height="22"/>**
+**<img src="[https://img.shields.io/badge/-Anime%20Orbit%20%E2%80%94%20Anime%20Discovery%20Platform-1a1a2e?style=flat-square&logo=crunchyroll&logoColor=orange](https://img.shields.io/badge/-Anime%20Orbit%20%E2%80%94%20Anime%20Discovery%20Platform-1a1a2e?style=flat-square&logo=crunchyroll&logoColor=orange)" height="22"/>**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-shonenanimeorbit.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://shonenanimeorbit.netlify.app/)
 [![Repo](https://img.shields.io/badge/Source-Anime__Orbit-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JohnChristopher777/Anime_Orbit)
@@ -160,7 +157,7 @@ Build • Learn • Secure • Repeat
 > A fully responsive **anime discovery platform** with categorized browsing and a sleek UI.
 
 <div align="center">
-  
+
 | Feature | Tech Used |
 |:---|:---|
 | Anime search & browse | Jikan API (MyAnimeList) |
@@ -169,9 +166,9 @@ Build • Learn • Secure • Repeat
 
 </div>
 
-<br />
+---
 
-## <img src="https://cdn.simpleicons.org/workplace/58A6FF" height="22"/> Experience
+## <img src="[https://cdn.simpleicons.org/workplace/58A6FF](https://cdn.simpleicons.org/workplace/58A6FF)" height="22"/> Experience
 
 <div align="center">
 
@@ -189,13 +186,13 @@ Build • Learn • Secure • Repeat
       <td><strong>Web Developer</strong></td>
       <td>Thozhan Technician Services</td>
       <td>July 2025 – Present</td>
-      <td><img src="https://img.shields.io/badge/Full--time-brightgreen?style=flat-square"/></td>
+      <td><img src="[https://img.shields.io/badge/Full--time-brightgreen?style=flat-square](https://img.shields.io/badge/Full--time-brightgreen?style=flat-square)"/></td>
     </tr>
     <tr>
       <td><strong>Web Development Intern</strong></td>
       <td>Madras MindWorks Pvt Ltd</td>
       <td>Dec 2025 – Feb 2026</td>
-      <td><img src="https://img.shields.io/badge/Internship-blue?style=flat-square"/></td>
+      <td><img src="[https://img.shields.io/badge/Internship-blue?style=flat-square](https://img.shields.io/badge/Internship-blue?style=flat-square)"/></td>
     </tr>
   </tbody>
 </table>
@@ -207,19 +204,20 @@ Build • Learn • Secure • Repeat
 **Thozhan Technician Services** &nbsp;|&nbsp; ![badge](https://img.shields.io/badge/Web%20Developer-brightgreen?style=flat-square) &nbsp;`July 2025 – Present`
 
 <div align="center">
-  
+
 | # | Responsibility |
 |:---:|:---|
 | 1 | Built customer-facing responsive web interfaces |
 | 2 | Enhanced UI functionality and cross-device user experience |
 
-<div />
+</div>
+
 <br/>
 
 **Madras MindWorks Pvt Ltd** &nbsp;|&nbsp; ![badge](https://img.shields.io/badge/Web%20Dev%20Intern-blue?style=flat-square) &nbsp;`Dec 2025 – Feb 2026`
 
 <div align="center">
-  
+
 | # | Responsibility |
 |:---:|:---|
 | 1 | Worked on real-time client applications in a professional dev environment |
@@ -228,7 +226,8 @@ Build • Learn • Secure • Repeat
 | 4 | Explored XR integration and browser-based 3D web experiences |
 
 </div>
-<br />
+
+---
 
 ## <img src="https://cdn.simpleicons.org/github/58A6FF" height="22"/> GitHub Statistics
 
@@ -239,7 +238,7 @@ Build • Learn • Secure • Repeat
 
 </div>
 
-<br/>
+---
 
 ## <img src="https://cdn.simpleicons.org/git/58A6FF" height="22"/> Contribution Activity
 
@@ -247,14 +246,15 @@ Build • Learn • Secure • Repeat
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JohnChristopher777&theme=tokyonight" />
 
+<br/><br/>
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JohnChristopher777&theme=tokyo-night&hide_border=true&area=true)]([https://github.com/JohnChristopher777](https://github.com/JohnChristopher777))
+
 </div>
-<br/>
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JohnChristopher777&theme=tokyo-night&hide_border=true&area=true)](https://github.com/JohnChristopher777)
+---
 
-<br />
-
-## <img src="https://cdn.simpleicons.org/duolingo/58A6FF" height="22"/> Languages
+## <img src="[https://cdn.simpleicons.org/duolingo/58A6FF](https://cdn.simpleicons.org/duolingo/58A6FF)" height="22"/> Languages
 
 <div align="center">
 
@@ -269,7 +269,7 @@ Build • Learn • Secure • Repeat
 
 </div>
 
-<br />
+---
 
 ## <img src="https://cdn.simpleicons.org/gitconnected/58A6FF" height="22"/> Connect With Me
 
@@ -280,12 +280,9 @@ Build • Learn • Secure • Repeat
 [![GitHub](https://img.shields.io/badge/GitHub-JohnChristopher777-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JohnChristopher777)
 [![LeetCode](https://img.shields.io/badge/LeetCode-JohnChristopher-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/JohnChristopher/)
 
-</div>
+<br/>
 
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)" width="100%"/>
 <br />
 
 "It is a long-stretch and tough journey, but definitely one worth remembering." 
