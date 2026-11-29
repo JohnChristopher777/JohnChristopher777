@@ -3,6 +3,9 @@
 <!-- Animated Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=John%20Christopher%20C&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Systems%20Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
 
+<!-- Typing Animation -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI-Powered+Application+Developer;Cybersecure+Systems+Developer;React+%7C+Node.js+%7C+Java+%7C+Python;Always+learning%2C+always+building)](https://git.io/typing-svg)
+
 <br/>
 
 <!-- Profile View Counter + Social Badges -->
@@ -18,7 +21,6 @@
 
 ## <img src="https://cdn.simpleicons.org/devdotto/58A6FF" width="22"/> About Me
 
-<img align = "right" alt="Coding GIF" width="360" src="https://raw.githubusercontent.com/gist/patevs/b007a0e98fb216438d4cbf559fac4166/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif" />
 
 ```console
 john@github:~$ whoami
@@ -108,6 +110,7 @@ Build • Learn • Secure • Repeat
 [![Repo](https://img.shields.io/badge/Source-social__check-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JohnChristopher777/social_check)
 
 </div>
+
 
 > A full-stack **OSINT-powered cybersecurity platform** combining React, FastAPI, Firebase, and AI.
 
@@ -264,10 +267,11 @@ Build • Learn • Secure • Repeat
 
 ---
 
+<div align="center">
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
-<br />
 
 "It is a long-stretch and tough journey, but definitely one worth remembering." 
 — John Christopher C
