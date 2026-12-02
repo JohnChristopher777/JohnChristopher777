@@ -234,7 +234,7 @@ Build • Learn • Secure • Repeat
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=JohnChristopher777&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=JohnChristopher777&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnChristopher777&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
 
 </div>
 
@@ -280,7 +280,7 @@ Build • Learn • Secure • Repeat
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-<br />
+
 
 "It is a long-stretch and tough journey, but definitely one worth remembering." 
 — John Christopher C
