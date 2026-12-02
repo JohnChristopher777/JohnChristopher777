@@ -13,7 +13,7 @@
 [![GitHub followers](https://img.shields.io/github/followers/JohnChristopher777?style=for-the-badge&logo=github&color=181717)](https://github.com/JohnChristopher777)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnchristopher777)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/JohnChristopher/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnchristopherc85@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=johnchristopherc85@gmail.com)
 
 </div>
 
@@ -233,7 +233,7 @@ Build • Learn • Secure • Repeat
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=JohnChristopher777&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" />
+![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=JohnChristopher777&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnChristopher777&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
 
 </div>
@@ -248,7 +248,7 @@ Build • Learn • Secure • Repeat
 
 <br/><br/>
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JohnChristopher777&theme=tokyo-night&hide_border=true&area=true)](https://github.com/JohnChristopher777)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JohnChristopher777&theme=tokyo-night&hide_border=true)](https://github.com/JohnChristopher777)
 
 </div>
 
