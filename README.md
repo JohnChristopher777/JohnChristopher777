@@ -234,7 +234,7 @@ Build • Learn • Secure • Repeat
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=JohnChristopher777&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnChristopher777&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=JohnChristopher777&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -245,10 +245,7 @@ Build • Learn • Secure • Repeat
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JohnChristopher777&theme=tokyonight" />
-
-<br/><br/>
-
-[![GitHub Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JohnChristopher777&theme=tokyonight)](https://github.com/JohnChristopher777)
+<br/>
 
 </div>
 
